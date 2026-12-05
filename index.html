@@ -38,13 +38,13 @@ img{display:block;max-width:100%}
  background:radial-gradient(ellipse 70% 60% at 55% 45%,#2a0509 0%,#0a0a0b 70%)}
 .mega{position:absolute;left:50%;top:70px;transform:translateX(-50%);font-family:Anton,Impact,sans-serif;font-size:min(28vw,400px);line-height:.82;letter-spacing:-.01em;
  background:linear-gradient(180deg,#e01530 0%,#a50d20 55%,rgba(80,4,12,.0) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;user-select:none;pointer-events:none}
-.photo{position:absolute;left:50%;bottom:0;transform:translateX(-46%);height:84%;z-index:2;display:flex;align-items:flex-end}
+.photo{position:absolute;left:50%;bottom:0;transform:translateX(-44%);height:80%;z-index:2;display:flex;align-items:flex-end}
 .photo img,.photo svg{height:100%;width:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
 .photo::after{content:"";position:absolute;left:-30%;right:-30%;bottom:0;height:22%;background:linear-gradient(0deg,var(--bg) 8%,transparent)}
 .intro{position:absolute;left:0;right:0;bottom:90px;z-index:3}
 .intro .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
 .hello{font-family:"Mrs Saint Delafield",cursive;font-size:64px;line-height:1;color:#fff;margin-bottom:-6px;transform:rotate(-4deg);transform-origin:left}
-.name{font-size:clamp(64px,8.6vw,124px);line-height:1.02;padding-top:.08em}
+.name{font-size:clamp(64px,8.6vw,124px);line-height:1.14;padding-top:.06em}
 .role{color:var(--red);font-weight:600;font-size:clamp(16px,1.6vw,21px);text-transform:uppercase;letter-spacing:.02em;margin:16px 0 12px;line-height:1.2}
 .bio{max-width:390px;color:#cfcfd4;font-size:15px}
 .loc{margin-top:18px;display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ddd}
@@ -176,13 +176,7 @@ footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
  <div class="mega" aria-hidden="true">PORTFOLIO</div>
 
  <div class="photo" id="photo">
-  <!-- FOTO: reemplazar por <img src="img/foto.png" alt="Andrés Beleño"> (PNG sin fondo) -->
-  <svg viewBox="0 0 400 520" aria-label="Foto de Andrés Beleño (pendiente)">
-   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b30"/><stop offset="1" stop-color="#0d0d0f"/></linearGradient></defs>
-   <circle cx="200" cy="150" r="92" fill="url(#g)"/>
-   <path d="M30 520c8-150 80-230 170-230s162 80 170 230z" fill="url(#g)"/>
-   <text x="200" y="160" fill="#555" font-family="Inter,Arial" font-size="15" text-anchor="middle">tu foto aquí</text>
-  </svg>
+  <img src="img/foto.png" alt="Andrés Beleño">
  </div>
 
  <div class="intro"><div class="wrap">

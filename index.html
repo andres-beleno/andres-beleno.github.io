@@ -1,0 +1,353 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Andrés Beleño · Portafolio · Ingeniería Industrial y Analítica de Datos</title>
+<meta name="description" content="Portafolio de Andrés Beleño, estudiante de Ingeniería Industrial (Universidad del Magdalena): analítica de datos, control estadístico de procesos, logística y mejora continua.">
+<meta property="og:title" content="Andrés Beleño · Portafolio">
+<meta property="og:description" content="Ingeniería Industrial · Analítica de datos, calidad y mejora continua.">
+<meta property="og:image" content="img/og.jpg">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 64 64'><rect width='64' height='64' rx='14' fill='%23c8102e'/><text x='32' y='44' font-family='Arial Black,Arial' font-size='30' font-weight='900' fill='white' text-anchor='middle'>AB</text></svg>">
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Anton&family=Inter:wght@300;400;500;600;700&family=Mrs+Saint+Delafield&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#0a0a0b;--bg2:#111113;--line:#26262a;--red:#d0142c;--red2:#8e0a1c;--txt:#f2f2f2;--mut:#a3a3a8}
+*{box-sizing:border-box;margin:0;padding:0}
+html{scroll-behavior:smooth}
+body{background:var(--bg);color:var(--txt);font-family:Inter,system-ui,sans-serif;font-weight:400;line-height:1.55;overflow-x:hidden}
+a{color:inherit;text-decoration:none}
+img{display:block;max-width:100%}
+.wrap{max-width:1280px;margin:auto;padding:0 32px}
+.disp{font-family:Anton,Impact,sans-serif;font-weight:400;letter-spacing:.01em;text-transform:uppercase;line-height:.92}
+.red{color:var(--red)}
+.eyebrow{font-size:12px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+
+/* top bar */
+.top{position:absolute;top:0;left:0;right:0;z-index:5}
+.top .wrap{display:flex;justify-content:space-between;align-items:flex-start;padding-top:22px}
+.top .who b{display:block;color:var(--red)}
+.top .who span{color:var(--mut)}
+.top nav{display:flex;gap:26px;font-size:13px;color:var(--mut)}
+.top nav a:hover{color:#fff}
+.avail{display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ddd}
+.avail i{color:var(--red);font-style:normal;font-size:16px}
+
+/* hero */
+.hero{position:relative;min-height:860px;height:100vh;max-height:1000px;overflow:hidden;border-bottom:1px solid var(--line);
+ background:radial-gradient(ellipse 70% 60% at 55% 45%,#2a0509 0%,#0a0a0b 70%)}
+.mega{position:absolute;left:50%;top:70px;transform:translateX(-50%);font-family:Anton,Impact,sans-serif;font-size:min(28vw,400px);line-height:.82;letter-spacing:-.01em;
+ background:linear-gradient(180deg,#e01530 0%,#a50d20 55%,rgba(80,4,12,.0) 100%);-webkit-background-clip:text;background-clip:text;color:transparent;white-space:nowrap;user-select:none;pointer-events:none}
+.photo{position:absolute;left:50%;bottom:0;transform:translateX(-46%);height:84%;z-index:2;display:flex;align-items:flex-end}
+.photo img,.photo svg{height:100%;width:auto;filter:drop-shadow(0 30px 60px rgba(0,0,0,.6))}
+.photo::after{content:"";position:absolute;left:-30%;right:-30%;bottom:0;height:22%;background:linear-gradient(0deg,var(--bg) 8%,transparent)}
+.intro{position:absolute;left:0;right:0;bottom:90px;z-index:3}
+.intro .wrap{display:flex;justify-content:space-between;align-items:flex-end;gap:30px}
+.hello{font-family:"Mrs Saint Delafield",cursive;font-size:64px;line-height:1;color:#fff;margin-bottom:-6px;transform:rotate(-4deg);transform-origin:left}
+.name{font-size:clamp(64px,8.6vw,124px);line-height:1.02;padding-top:.08em}
+.role{color:var(--red);font-weight:600;font-size:clamp(16px,1.6vw,21px);text-transform:uppercase;letter-spacing:.02em;margin:16px 0 12px;line-height:1.2}
+.bio{max-width:390px;color:#cfcfd4;font-size:15px}
+.loc{margin-top:18px;display:flex;align-items:center;gap:10px;font-size:12px;letter-spacing:.12em;text-transform:uppercase;color:#ddd}
+.loc svg{width:16px;height:16px;stroke:var(--red)}
+.side{width:280px}
+.spark{display:flex;align-items:center;gap:16px;margin-bottom:46px}
+.spark .c{flex:none;width:60px;height:60px;border-radius:50%;border:1px solid var(--red);display:grid;place-items:center;box-shadow:0 0 30px rgba(208,20,44,.35) inset}
+.spark p{font-size:14px;color:#e6e6e6}
+.stat{display:flex;align-items:center;gap:18px;padding:16px 0;border-top:1px solid #ffffff22}
+.stat:first-of-type{border-top:0}
+.stat b{font-family:Anton,sans-serif;font-weight:400;font-size:46px;color:var(--red);line-height:1;min-width:92px}
+.stat span{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:#cfcfd4;line-height:1.5}
+
+/* sections */
+section{border-bottom:1px solid var(--line)}
+.sh{display:flex;align-items:center;gap:24px;padding:64px 0 34px}
+.sh h2{font-size:30px;font-family:Inter;font-weight:700;letter-spacing:.01em;text-transform:uppercase;white-space:nowrap}
+.sh .ln{flex:1;height:1px;background:#3a3a40}
+.sh .more{font-size:12px;letter-spacing:.14em;text-transform:uppercase;color:var(--mut);display:flex;align-items:center;gap:14px;white-space:nowrap}
+.sh .more:hover{color:#fff}
+
+/* projects */
+.filters{display:flex;gap:10px;flex-wrap:wrap;margin:-12px 0 30px}
+.filters button{font:inherit;font-size:12px;letter-spacing:.1em;text-transform:uppercase;background:transparent;color:var(--mut);border:1px solid #333;padding:8px 14px;border-radius:2px;cursor:pointer}
+.filters button.on,.filters button:hover{border-color:var(--red);color:#fff}
+.projects{display:grid;grid-template-columns:repeat(3,1fr);gap:28px 26px;padding-bottom:70px}
+.pj{display:flex;flex-direction:column;group:1}
+.pj .th{position:relative;overflow:hidden;border:1px solid #2a2a2e;aspect-ratio:16/9;background:#151517}
+.pj .th img{width:100%;height:100%;object-fit:cover;object-position:top;transition:transform .5s ease,filter .5s}
+.pj:hover .th img{transform:scale(1.05)}
+.pj .th .tag{position:absolute;left:10px;top:10px;background:rgba(10,10,11,.82);border:1px solid #ffffff22;font-size:10px;letter-spacing:.14em;text-transform:uppercase;padding:5px 8px}
+.pj .th .ov{position:absolute;inset:0;background:linear-gradient(0deg,rgba(208,20,44,.85),rgba(208,20,44,0) 60%);opacity:0;transition:opacity .35s;display:flex;align-items:flex-end;padding:16px;font-size:13px;font-weight:600}
+.pj:hover .th .ov{opacity:1}
+.pj .meta{display:flex;align-items:center;gap:18px;padding-top:16px}
+.pj .num{font-family:Anton,sans-serif;font-size:38px;color:var(--red);line-height:1}
+.pj .t{flex:1}
+.pj .t b{display:block;font-size:15px;letter-spacing:.04em;text-transform:uppercase}
+.pj .t span{font-size:12px;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}
+.pj .arr{width:30px;transition:transform .3s}
+.pj:hover .arr{transform:translateX(6px)}
+.pj p{font-size:14px;color:#b9b9be;margin-top:10px}
+.pj .stack{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.pj .stack em{font-style:normal;font-size:11px;color:#d6d6da;border:1px solid #333;padding:3px 8px}
+.pj.hide{display:none}
+
+/* experience */
+.exp{display:grid;grid-template-columns:1fr 1fr;gap:0;padding-bottom:70px}
+.job{padding:26px 30px 26px 0;border-top:1px solid var(--line);display:grid;grid-template-columns:110px 1fr;gap:18px}
+.job:nth-child(even){padding-left:30px;padding-right:0;border-left:1px solid var(--line)}
+.job .d{font-size:12px;color:var(--red);letter-spacing:.06em;text-transform:uppercase;font-weight:600;line-height:1.4}
+.job b{display:block;font-size:17px}
+.job .org{color:var(--mut);font-size:13px;margin:2px 0 10px}
+.job p{font-size:14px;color:#c4c4c9}
+
+/* three-col */
+.tri{display:grid;grid-template-columns:1fr 1fr .8fr}
+.tri>div{padding:56px 40px 56px 0}
+.tri>div+div{padding-left:40px;border-left:1px solid var(--line)}
+.tri h3{font-size:24px;font-weight:700;text-transform:uppercase;margin-bottom:28px}
+.lbl{color:var(--red);font-size:13px;font-weight:700;letter-spacing:.08em;text-transform:uppercase;margin:0 0 16px}
+.edu{display:flex;justify-content:space-between;gap:16px;margin-bottom:18px}
+.edu b{display:block;font-size:15px}.edu span{font-size:13px;color:var(--mut)}
+.edu i{font-style:normal;color:var(--red);font-size:13px;white-space:nowrap}
+.chips{display:grid;grid-template-columns:repeat(3,1fr);gap:10px;margin-top:6px}
+.chips span{border:1px solid #3a3a40;font-size:11px;letter-spacing:.06em;text-transform:uppercase;text-align:center;padding:10px 6px;color:#e2e2e6}
+.step{display:grid;grid-template-columns:44px 52px 1fr;align-items:center;gap:14px;position:relative;padding:10px 0}
+.step .n{font-family:Anton,sans-serif;color:var(--red);font-size:24px}
+.step .ic{width:52px;height:52px;border-radius:50%;border:1px solid #4a4a50;display:grid;place-items:center;background:var(--bg);position:relative;z-index:1}
+.step .ic svg{width:22px;height:22px;stroke:#eee}
+.step b{color:var(--red);text-transform:uppercase;font-size:13px;letter-spacing:.08em;display:block}
+.step span{font-size:13px;color:#c4c4c9}
+.steps{position:relative}
+.steps::before{content:"";position:absolute;left:84px;top:36px;bottom:36px;width:1px;background:#3a3a40}
+.quote{background:linear-gradient(160deg,#b30f24,#5c0612);padding:56px 40px!important;display:flex;flex-direction:column;justify-content:space-between;position:relative}
+.quote .qm{font-family:Anton;font-size:90px;line-height:.6;color:#ffffffcc}
+.quote p{font-size:22px;line-height:1.4;margin:20px 0}
+.quote .sig{font-family:"Mrs Saint Delafield",cursive;font-size:52px;line-height:1}
+.quote small{display:block;margin-top:40px;font-size:12px;letter-spacing:.14em;text-transform:uppercase;line-height:1.7}
+
+/* certs */
+.certs{display:grid;grid-template-columns:repeat(4,1fr);gap:1px;background:var(--line);border:1px solid var(--line);margin-bottom:70px}
+.cert{background:var(--bg);padding:22px}
+.cert .who{font-size:11px;letter-spacing:.14em;text-transform:uppercase;color:var(--red);font-weight:700}
+.cert b{display:block;margin-top:8px;font-size:15px;line-height:1.3}
+.cert span{display:block;margin-top:6px;font-size:12px;color:var(--mut)}
+
+/* contact */
+.contact .wrap{display:grid;grid-template-columns:1fr 1.1fr;gap:50px;padding-top:70px;padding-bottom:70px;align-items:center}
+.contact h2{font-size:clamp(40px,4.6vw,64px);font-family:Inter;font-weight:800;line-height:1.05;text-transform:uppercase}
+.contact h2 i{color:var(--red);font-style:normal}
+.contact .lead{color:#c4c4c9;max-width:420px;margin:18px 0 30px}
+.cta{display:inline-flex;align-items:center;gap:14px;color:var(--red);font-size:13px;letter-spacing:.14em;text-transform:uppercase;font-weight:600}
+.cta .c{width:44px;height:44px;border:1px solid var(--red);border-radius:50%;display:grid;place-items:center}
+.links a{display:flex;align-items:center;gap:18px;padding:16px 0;border-bottom:1px solid var(--line);font-size:15px;transition:color .2s}
+.links a:hover{color:var(--red)}
+.links .c{flex:none;width:44px;height:44px;border:1px solid #4a4a50;border-radius:50%;display:grid;place-items:center}
+.links svg{width:18px;height:18px;stroke:var(--red)}
+footer{padding:24px 0;color:#77777d;font-size:12px}
+footer .wrap{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+
+/* reveal */
+.rv{opacity:0;transform:translateY(24px);transition:opacity .8s ease,transform .8s ease}
+.rv.in{opacity:1;transform:none}
+
+@media(max-width:1020px){
+ .projects{grid-template-columns:1fr 1fr}.tri{grid-template-columns:1fr}.tri>div+div{border-left:0;padding-left:0;border-top:1px solid var(--line)}
+ .tri>div{padding-right:0}.quote{padding:40px 28px!important}.certs{grid-template-columns:1fr 1fr}.top nav{display:none}
+ .exp{grid-template-columns:1fr}.job:nth-child(even){border-left:0;padding-left:0}
+ .side{display:none}
+}
+@media(max-width:680px){
+ .wrap{padding:0 20px}.hero{min-height:760px}.mega{font-size:34vw;top:96px}.photo{height:62%;transform:translateX(-50%);bottom:140px}
+ .intro{bottom:28px}.name{font-size:60px}.hello{font-size:48px}.bio{display:none}
+ .projects{grid-template-columns:1fr}.certs{grid-template-columns:1fr}.contact .wrap{grid-template-columns:1fr}
+ .chips{grid-template-columns:1fr 1fr}.sh h2{font-size:22px}.sh .more{display:none}.job{grid-template-columns:1fr;gap:6px}
+ .top .avail{display:none}
+}
+</style>
+</head>
+<body>
+
+<header class="hero" id="inicio">
+ <div class="top"><div class="wrap">
+  <div class="who eyebrow"><b>Ingeniería Industrial</b><span>Analítica de datos</span></div>
+  <nav><a href="#proyectos">Proyectos</a><a href="#experiencia">Experiencia</a><a href="#formacion">Formación</a><a href="#contacto">Contacto</a></nav>
+  <div class="avail">Disponible para prácticas <i>✦</i></div>
+ </div></div>
+
+ <div class="mega" aria-hidden="true">PORTFOLIO</div>
+
+ <div class="photo" id="photo">
+  <!-- FOTO: reemplazar por <img src="img/foto.png" alt="Andrés Beleño"> (PNG sin fondo) -->
+  <svg viewBox="0 0 400 520" aria-label="Foto de Andrés Beleño (pendiente)">
+   <defs><linearGradient id="g" x1="0" y1="0" x2="0" y2="1"><stop offset="0" stop-color="#2b2b30"/><stop offset="1" stop-color="#0d0d0f"/></linearGradient></defs>
+   <circle cx="200" cy="150" r="92" fill="url(#g)"/>
+   <path d="M30 520c8-150 80-230 170-230s162 80 170 230z" fill="url(#g)"/>
+   <text x="200" y="160" fill="#555" font-family="Inter,Arial" font-size="15" text-anchor="middle">tu foto aquí</text>
+  </svg>
+ </div>
+
+ <div class="intro"><div class="wrap">
+  <div>
+   <div class="hello">Hola, soy</div>
+   <h1 class="disp name">Andrés<br>Beleño</h1>
+   <div class="role">Estudiante de Ingeniería Industrial<br>Datos · Calidad · Mejora continua</div>
+   <p class="bio">Convierto datos de procesos reales en decisiones: control estadístico, optimización logística, distribución de planta y apps que la gente usa en su trabajo.</p>
+   <div class="loc"><svg viewBox="0 0 24 24" fill="none" stroke-width="2"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg> Santa Marta, Colombia</div>
+  </div>
+  <div class="side">
+   <div class="spark"><div class="c"><svg width="22" height="22" viewBox="0 0 24 24" fill="#fff"><path d="M12 0l2.4 9.6L24 12l-9.6 2.4L12 24l-2.4-9.6L0 12l9.6-2.4z"/></svg></div><p>Del dato del proceso a la mejora que se puede medir.</p></div>
+   <div class="stat"><b>9+</b><span>Proyectos<br>aplicados</span></div>
+   <div class="stat"><b>8</b><span>Certificaciones<br>en datos y calidad</span></div>
+   <div class="stat"><b>~60</b><span>Estudiantes acompañados<br>por semestre como monitor</span></div>
+  </div>
+ </div></div>
+</header>
+
+<section id="proyectos"><div class="wrap">
+ <div class="sh"><h2>Proyectos seleccionados</h2><div class="ln"></div><a class="more" href="https://github.com/andres-beleno" target="_blank" rel="noopener">Ver todo en GitHub <svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor"><path d="M0 6h32M27 1l5 5-5 5"/></svg></a></div>
+ <div class="filters" id="filters">
+  <button class="on" data-f="all">Todos</button><button data-f="datos">Datos y estadística</button><button data-f="calidad">Calidad</button><button data-f="ops">Logística y operaciones</button><button data-f="apps">Apps</button>
+ </div>
+ <div class="projects" id="pjs">
+
+  <a class="pj rv" data-c="apps ops calidad" href="https://andres-beleno.github.io/Trazo/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/trazo.jpg" alt="Trazo" loading="lazy"><span class="tag">Piloto en empresa real</span><div class="ov">Ver vista previa →</div></div>
+   <div class="meta"><span class="num">01</span><div class="t"><b>Trazo</b><span>Sistema de compras · Proyecto Culminante</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>Requisiciones de compra de la solicitud a la entrega para una empresa de servicios logísticos y portuarios: prioridad automática, niveles de aprobación, inventario con QR, proveedores con AHP e indicadores. En prueba piloto desde diciembre de 2026.</p>
+   <div class="stack"><em>JavaScript</em><em>PostgreSQL</em><em>Supabase</em><em>AHP</em><em>RUC</em></div>
+  </a>
+
+  <a class="pj rv" data-c="datos apps" href="https://andres-beleno.github.io/Proyecto4-Recomendador-Procaps/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/procaps.jpg" alt="Recomendador Procaps" loading="lazy"><span class="tag">496 mil compras reales</span><div class="ov">Abrir prototipo →</div></div>
+   <div class="meta"><span class="num">02</span><div class="t"><b>Recomendador Procaps</b><span>Estadística Industrial · Machine learning</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>Sistema de recomendación con datos reales de la tienda de colaboradores (5.888 compradores, 732 productos). Los modelos colaborativos superan a «los más vendidos» con significancia estadística (McNemar y Wilcoxon con Holm).</p>
+   <div class="stack"><em>R</em><em>Filtrado colaborativo</em><em>Inferencia</em><em>HTML/JS</em></div>
+  </a>
+
+  <a class="pj rv" data-c="ops" href="https://andres-beleno.github.io/distribucion-planta-metalmecanica/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/planta.jpg" alt="Distribución de planta" loading="lazy"><span class="tag">Antes / después</span><div class="ov">Ver galería y video →</div></div>
+   <div class="meta"><span class="num">03</span><div class="t"><b>Distribución de planta en U</b><span>Diseño de instalaciones · SketchUp</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>Levantamiento 3D de un taller metalmecánico a partir de videos, visita técnica y entrevista, y propuesta de redistribución en U con 13 zonas, flujo ordenado del producto y ruta de evacuación demarcada.</p>
+   <div class="stack"><em>SketchUp</em><em>Ruby</em><em>Distribución de planta</em><em>SST</em></div>
+  </a>
+
+  <a class="pj rv" data-c="ops datos" href="https://andres-beleno.github.io/red-logistica-3d/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/red3d.jpg" alt="Red logística 3D" loading="lazy"><span class="tag">Optimización MILP</span><div class="ov">Abrir en 3D →</div></div>
+   <div class="meta"><span class="num">04</span><div class="t"><b>Red logística 3D</b><span>Logística integral · GAMS</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>Modelo de programación lineal entera mixta para una cadena de suministro en Colombia (Pasto, Santa Marta, Tunja y hub en Armenia), con escenarios comparados y un gemelo digital 3D de la solución óptima.</p>
+   <div class="stack"><em>GAMS</em><em>MILP</em><em>Three.js</em><em>Escenarios</em></div>
+  </a>
+
+  <a class="pj rv" data-c="calidad apps" href="https://andres-beleno.github.io/qualitrack-cep/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/qualitrack.jpg" alt="QualiTrack" loading="lazy"><span class="tag">Caso de campo</span><div class="ov">Abrir demo →</div></div>
+   <div class="meta"><span class="num">05</span><div class="t"><b>QualiTrack</b><span>Control estadístico de procesos</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>App web de CEP construida a partir de una visita a una envasadora de agua en Santa Marta: cartas X̄-R, Fase I, alertas y capacidad del proceso (Cp, Cpk).</p>
+   <div class="stack"><em>SPC</em><em>Cp · Cpk</em><em>JavaScript</em></div>
+  </a>
+
+  <a class="pj rv" data-c="datos" href="https://andres-beleno.github.io/data-flow-spotify/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/dataflow.jpg" alt="DATA / FLOW" loading="lazy"><span class="tag">Informe técnico</span><div class="ov">Leer informe →</div></div>
+   <div class="meta"><span class="num">06</span><div class="t"><b>DATA / FLOW</b><span>Muestreo · Regresión de Firth</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>¿Las canciones con letra explícita se quedan más en el Top 200 de Spotify Colombia? Muestreo estratificado, regresión de Firth y un modelo de lenguaje validado como instrumento de medición.</p>
+   <div class="stack"><em>Python</em><em>R</em><em>Muestreo</em><em>NLP</em></div>
+  </a>
+
+  <a class="pj rv" data-c="ops apps" href="https://andres-beleno.github.io/ruta-critica-cpm/" target="_blank" rel="noopener">
+   <div class="th"><img src="img/cpm.jpg" alt="Ruta crítica CPM" loading="lazy"><span class="tag">Herramienta</span><div class="ov">Abrir app →</div></div>
+   <div class="meta"><span class="num">07</span><div class="t"><b>Ruta crítica (CPM)</b><span>Gestión de proyectos</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>Calcula tiempos próximos y lejanos, holguras y la ruta crítica de un proyecto, dibuja el diagrama de red y carga las actividades desde Excel.</p>
+   <div class="stack"><em>CPM</em><em>Grafos</em><em>Excel</em></div>
+  </a>
+
+  <a class="pj rv" data-c="calidad datos" href="https://github.com/andres-beleno/InsigmaFlow" target="_blank" rel="noopener">
+   <div class="th"><img src="img/insigma.jpg" alt="InsigmaFlow" loading="lazy"><span class="tag">Streamlit</span><div class="ov">Ver código →</div></div>
+   <div class="meta"><span class="num">08</span><div class="t"><b>InsigmaFlow</b><span>Estudio CEP completo</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>App en Python que recorre un estudio de calidad para una fábrica de bloques de concreto: Fase I y II, atributos, capacidad, muestreo de aceptación y costos de calidad.</p>
+   <div class="stack"><em>Python</em><em>Streamlit</em><em>Muestreo de aceptación</em></div>
+  </a>
+
+  <a class="pj rv" data-c="datos" href="#experiencia">
+   <div class="th"><img src="img/apuestas.jpg" alt="Calibración de cuotas" loading="lazy"><span class="tag">Semillero de investigación</span><div class="ov">Ver en experiencia →</div></div>
+   <div class="meta"><span class="num">09</span><div class="t"><b>Eficiencia de mercado</b><span>Semillero de ciencia de datos</span></div><svg class="arr" viewBox="0 0 34 12" fill="none" stroke="#fff"><path d="M0 6h32M27 1l5 5-5 5"/></svg></div>
+   <p>Calibración de las cuotas de cierre de Bet365 y Pinnacle en la Premier League y LaLiga (2022/23–2024/25) y efecto del público local durante la pandemia.</p>
+   <div class="stack"><em>R</em><em>Calibración</em><em>Overround</em></div>
+  </a>
+
+ </div>
+</div></section>
+
+<section id="experiencia"><div class="wrap">
+ <div class="sh"><h2>Experiencia académica</h2><div class="ln"></div></div>
+ <div class="exp">
+  <div class="job rv"><div class="d">Feb 2025<br>— hoy</div><div><b>Monitor de Diseño de Experimentos</b><div class="org">Universidad del Magdalena</div><p>Acompaño 3 cursos (cerca de 60 estudiantes por semestre) en diseños factoriales, ANOVA, Taguchi y superficie de respuesta, orientando el análisis hacia la optimización de procesos.</p></div></div>
+  <div class="job rv"><div class="d">Feb 2026<br>— hoy</div><div><b>Monitor de Control Estadístico de Procesos</b><div class="org">Universidad del Magdalena</div><p>200 horas por semestre orientando el uso de cartas de control, análisis de capacidad y fundamentos de Six Sigma y mejora continua basada en datos.</p></div></div>
+  <div class="job rv"><div class="d">Nov 2025<br>— hoy</div><div><b>Investigador · Semillero de Ciencia de Datos</b><div class="org">Grupo de Estadística y Métodos Cuantitativos · Unimagdalena</div><p>Investigación aplicada con el Prof. Enrique J. De La Hoz Domínguez sobre calibración y eficiencia de mercado de cuotas deportivas.</p></div></div>
+  <div class="job rv"><div class="d">Mar — May<br>2026</div><div><b>Docente de tutorías en Estadística</b><div class="org">Universidad Sergio Arboleda</div><p>Diseñé e impartí 3 talleres de Estadística y CEP a 15 estudiantes de 6.º a 8.º semestre de Ingeniería Industrial.</p></div></div>
+ </div>
+</div></section>
+
+<section id="formacion"><div class="wrap tri">
+ <div class="rv">
+  <h3>Formación y habilidades</h3>
+  <div class="lbl">Educación</div>
+  <div class="edu"><div><b>Ingeniería Industrial · 8.º semestre</b><span>Universidad del Magdalena</span></div><i>2022 — hoy</i></div>
+  <div class="edu"><div><b>Calidad: gestión del mejoramiento continuo</b><span>SENA</span></div><i>En curso</i></div>
+  <div class="edu"><div><b>Diplomado en Docencia para la Educación Superior</b><span>Universidad Sergio Arboleda</span></div><i>En curso</i></div>
+  <div class="lbl" style="margin-top:30px">Herramientas</div>
+  <div class="chips"><span>Python</span><span>R</span><span>SQL</span><span>Power BI</span><span>Excel</span><span>Minitab</span><span>GAMS</span><span>Arena</span><span>SketchUp</span></div>
+ </div>
+ <div class="rv">
+  <h3>Cómo trabajo</h3>
+  <div class="steps">
+   <div class="step"><span class="n">01</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><circle cx="11" cy="11" r="7"/><path d="M21 21l-4.5-4.5"/></svg></span><div><b>Definir</b><span>Entender el proceso, el cliente y el problema real en sitio.</span></div></div>
+   <div class="step"><span class="n">02</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M3 21V9M9 21V3M15 21v-8M21 21V6"/></svg></span><div><b>Medir</b><span>Levantar datos confiables: tiempos, medidas, registros.</span></div></div>
+   <div class="step"><span class="n">03</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M3 17l6-6 4 4 8-8"/><path d="M15 7h6v6"/></svg></span><div><b>Analizar</b><span>Estadística, modelos y simulación para encontrar las causas.</span></div></div>
+   <div class="step"><span class="n">04</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M14.7 6.3a4 4 0 0 0-5.4 5.4L3 18l3 3 6.3-6.3a4 4 0 0 0 5.4-5.4l-2.5 2.5-2.5-.5-.5-2.5z"/></svg></span><div><b>Mejorar</b><span>Proponer y construir la solución: rediseños, modelos o apps.</span></div></div>
+   <div class="step"><span class="n">05</span><span class="ic"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.7"><path d="M12 3l8 4v5c0 5-3.5 8-8 9-4.5-1-8-4-8-9V7z"/><path d="M9 12l2 2 4-4"/></svg></span><div><b>Controlar</b><span>Indicadores y cartas de control para que la mejora se sostenga.</span></div></div>
+  </div>
+ </div>
+ <div class="quote rv">
+  <div><div class="qm">“</div><p>Los datos cuentan lo que pasa en el proceso; la ingeniería lo convierte en mejoras que se pueden medir.</p><div class="sig">Andrés</div></div>
+  <small>Hagamos algo<br>que mejore tu operación ✦</small>
+ </div>
+</div></section>
+
+<section><div class="wrap">
+ <div class="sh"><h2>Certificaciones</h2><div class="ln"></div><a class="more" href="https://www.linkedin.com/in/andr%C3%A9s-bele%C3%B1o-mej%C3%ADa-6315573b1" target="_blank" rel="noopener">Ver en LinkedIn <svg width="34" height="12" viewBox="0 0 34 12" fill="none" stroke="currentColor"><path d="M0 6h32M27 1l5 5-5 5"/></svg></a></div>
+ <div class="certs">
+  <div class="cert rv"><div class="who">SENA</div><b>Auditoría interna de calidad · NTC ISO 9001</b></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Data Analyst in Python</b><span>Track profesional</span></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Data Analyst in Power BI</b><span>Track profesional</span></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Associate Data Analyst in SQL</b><span>Track profesional</span></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Statistician in R</b><span>Track profesional</span></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Applied Statistics in Python</b><span>Track de habilidades</span></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Machine Learning Engineer</b><span>Track profesional</span></div>
+  <div class="cert rv"><div class="who">DataCamp</div><b>Data Engineer in Python</b><span>Track profesional</span></div>
+ </div>
+</div></section>
+
+<section class="contact" id="contacto"><div class="wrap">
+ <div class="rv">
+  <h2>Trabajemos<br>juntos <i>✦</i></h2>
+  <p class="lead">Busco mi práctica profesional en calidad, analítica de datos, mejora continua u operaciones. Si tu equipo necesita a alguien que mida, analice y mejore procesos, hablemos.</p>
+  <a class="cta" href="mailto:andresfelipebateria888@gmail.com"><span class="c">→</span> Escríbeme</a>
+ </div>
+ <div class="links rv">
+  <a href="mailto:andresfelipebateria888@gmail.com"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="5" width="18" height="14" rx="2"/><path d="M3 7l9 6 9-6"/></svg></span>andresfelipebateria888@gmail.com</a>
+  <a href="https://www.linkedin.com/in/andr%C3%A9s-bele%C3%B1o-mej%C3%ADa-6315573b1" target="_blank" rel="noopener"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><rect x="3" y="3" width="18" height="18" rx="3"/><path d="M8 10v7M8 7v.01M12 17v-4a2 2 0 0 1 4 0v4M12 10v7"/></svg></span>LinkedIn · Andrés Beleño Mejía</a>
+  <a href="https://github.com/andres-beleno" target="_blank" rel="noopener"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M9 19c-4 1.5-4-2-6-2.5M15 21v-3.5c0-1 .1-1.4-.5-2 2.8-.3 5.5-1.4 5.5-6a4.6 4.6 0 0 0-1.3-3.2 4.2 4.2 0 0 0-.1-3.2s-1.1-.3-3.5 1.3a12 12 0 0 0-6.2 0C6.5 2.8 5.4 3.1 5.4 3.1a4.2 4.2 0 0 0-.1 3.2A4.6 4.6 0 0 0 4 9.5c0 4.6 2.7 5.7 5.5 6-.6.6-.6 1.2-.5 2V21"/></svg></span>github.com/andres-beleno</a>
+  <a href="#inicio"><span class="c"><svg viewBox="0 0 24 24" fill="none" stroke-width="1.8"><path d="M12 21s-7-6.2-7-11a7 7 0 1 1 14 0c0 4.8-7 11-7 11z"/><circle cx="12" cy="10" r="2.5"/></svg></span>Santa Marta, Colombia</a>
+ </div>
+</div></section>
+
+<footer><div class="wrap"><span>© 2026 Andrés Felipe Beleño Mejía</span><span>Ingeniería Industrial · Universidad del Magdalena</span></div></footer>
+
+<script>
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.12});
+document.querySelectorAll('.rv').forEach(el=>io.observe(el));
+setTimeout(()=>document.querySelectorAll('.rv').forEach(el=>el.classList.add('in')),2500);
+document.getElementById('filters').onclick=e=>{const b=e.target.closest('button');if(!b)return;
+ document.querySelectorAll('#filters button').forEach(x=>x.classList.toggle('on',x===b));
+ const f=b.dataset.f;document.querySelectorAll('.pj').forEach(p=>p.classList.toggle('hide',f!=='all'&&!p.dataset.c.split(' ').includes(f)));};
+</script>
+</body>
+</html>
